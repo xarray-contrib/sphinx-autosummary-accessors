@@ -241,7 +241,8 @@ def patch_autosummary_9(app, cls):
                         max_chars = max(10, max_item_chars - len(display_name))
                         sig = mangle_signature(sig, max_chars=max_chars)
 
-                [docstring_lines] = documenter.get_doc()
+                docstrings = documenter.get_doc()
+                docstring_lines = docstrings[0] if docstrings else []
                 summary = extract_summary(docstring_lines, document_settings)
 
                 items.append((display_name, sig, summary, real_name))

@@ -103,3 +103,11 @@ becomes:
    :template: custom-template.rst
 
    TestAccessor
+
+An accessor method without a docstring still appears in the summary table:
+
+.. autosummary::
+   :toctree: generated/
+   :template: autosummary/accessor_method.rst
+
+   Example.test2.identity
