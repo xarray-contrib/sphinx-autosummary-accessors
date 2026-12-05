@@ -57,3 +57,6 @@ class Test2Accessor:
 
     def __init__(self, obj):
         self._obj = obj
+
+    def identity(self):
+        return self._obj._data
